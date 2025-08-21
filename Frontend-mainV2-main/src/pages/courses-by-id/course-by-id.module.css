@@ -1,0 +1,223 @@
+.coursePage {
+  min-height: 100vh;
+  padding: 2rem 0;
+  transition: all 0.3s ease;
+}
+
+.coursePage.light {
+  --bg-color: #ffffff;
+  --text-color: #000000;
+  --card-bg: #ffffff;
+  --card-border: #e0e0e0;
+  --accent-color: #ffd700;
+  --button-bg: #000000;
+  --button-color: #ffd700;
+}
+
+.coursePage.dark {
+  --bg-color: #000000;
+  --text-color: #ffd700;
+  --card-bg: #1a1a1a;
+  --card-border: #333333;
+  --accent-color: #ffd700;
+  --button-bg: #ffd700;
+  --button-color: #000000;
+}
+
+.courseCard {
+  background-color: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.courseHeader {
+  position: relative;
+}
+
+.courseImageContainer {
+  position: relative;
+  height: 300px;
+  overflow: hidden;
+}
+
+.courseImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.courseTitleOverlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background-color: rgba(0, 0, 0, 0.7);
+  padding: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.courseTitle {
+  color: var(--accent-color);
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.bookmark, .bookmarkChoose {
+  font-size: 1.5rem;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.bookmark {
+  color: var(--accent-color);
+}
+
+.bookmarkChoose {
+  color: var(--accent-color);
+}
+
+.courseStats {
+  display: flex;
+  justify-content: space-around;
+  padding: 1rem;
+  background-color: var(--accent-color);
+  color: var(--bg-color);
+}
+
+.statItem {
+  display: flex;
+  align-items: center;
+}
+
+.statIcon {
+  margin-right: 0.2rem;
+}
+
+.courseContent {
+  padding: 2rem;
+  color: var(--text-color);
+}
+
+.courseDescription, .instructorSection, .lessonsList {
+  margin-bottom: 2rem;
+}
+
+.instructorInfo {
+  display: flex;
+  align-items: center;
+}
+
+.instructorIcon {
+  margin-right: 0.5rem;
+}
+
+/* Accordion Styles */
+:global(.accordion) {
+  --bs-accordion-bg: var(--card-bg);
+  --bs-accordion-border-color: var(--accent-color);
+  --bs-accordion-btn-bg: var(--card-bg);
+  --bs-accordion-btn-color: var(--text-color);
+  --bs-accordion-active-bg: var(--accent-color);
+  --bs-accordion-active-color: var(--bg-color);
+}
+
+:global(.accordion-item) {
+  background-color: var(--card-bg);
+  border: 1px solid var(--accent-color);
+  margin-bottom: 0.5rem;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+:global(.accordion-button) {
+  background-color: var(--card-bg) !important;
+  color: var(--text-color) !important;
+  padding: 1rem;
+  font-weight: 500;
+}
+
+:global(.accordion-button:not(.collapsed)) {
+  background-color: var(--accent-color) !important;
+  color: var(--bg-color) !important;
+}
+
+:global(.accordion-button::after) {
+  filter: invert(1);
+}
+
+:global(.accordion-body) {
+  background-color: var(--card-bg);
+  color: var(--text-color);
+  padding: 1rem;
+}
+
+.lessonList {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+.lessonItem {
+  padding: 0.75rem 1rem;
+  margin-bottom: 0.5rem;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+  background-color: var(--card-bg);
+  color: var(--text-color);
+  border: 1px solid var(--card-border);
+}
+
+.lessonItem:hover {
+  background-color: var(--accent-color);
+  color: var(--bg-color);
+  transform: translateX(5px);
+}
+
+.loadingContainer, .errorContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  color: var(--text-color);
+}
+
+.spinner {
+  color: var(--accent-color);
+}
+
+.error, .notFound {
+  color: #ff6b6b;
+  font-size: 1.2rem;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .courseStats {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .statItem {
+    margin-bottom: 0.5rem;
+  }
+}
+
+.buyButton {
+  margin-top: 1rem;
+  padding: 0.75rem 1.5rem;
+  padding-right: 50px;
+  font-weight: 500;
+  background-color: var(--accent-color);
+  color: var(--bg-color);
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+

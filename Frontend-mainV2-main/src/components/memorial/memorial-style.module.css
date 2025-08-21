@@ -1,0 +1,25 @@
+.memorialContainer {
+  width:100%;
+  display:flex;
+  }
+  
+  .memorialImage {
+    width: 350px;
+    height: 300px;
+    border-radius: 25%; 
+    margin-bottom: 1rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .memorialTitle {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+  }
+  
+  .memorialText {
+    font-size: 1.1rem;
+    line-height: 1.5;
+  }
+  .bl{
+    margin-left: 10px;
+  }

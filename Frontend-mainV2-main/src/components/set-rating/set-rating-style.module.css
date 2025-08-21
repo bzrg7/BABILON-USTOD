@@ -1,0 +1,10 @@
+.ratingContainer {
+    cursor: pointer;
+    display: flex;
+    gap: 5px;
+  }
+  
+  .star {
+    transition: color 0.2s;
+  }
+  

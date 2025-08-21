@@ -1,0 +1,43 @@
+*{
+    margin: 0;
+}
+html, body {  
+  height: 100%;  
+}  
+
+body {  
+  display: flex;  
+  flex-direction: column;  
+}  
+.slider
+{
+    max-height: 400px;
+    
+}
+.dropdown-submenu {
+    position: absolute;
+    top: 0;
+    left: 100%;
+    margin-top: -1px;
+  }
+  
+  @media (max-width: 991px) {
+    .dropdown-submenu {
+      position: static;
+      margin-left: 1rem;
+    }
+  }
+  
+  .navbar-nav .nav-link {
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+  }
+  
+  @media (max-width: 991px) {
+    .navbar-nav .nav-link {
+      padding-left: 0;
+      padding-right: 0;
+    }
+  }
+  
+  

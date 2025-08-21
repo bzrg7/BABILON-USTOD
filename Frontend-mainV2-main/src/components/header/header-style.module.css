@@ -1,0 +1,288 @@
+.navbar {
+  padding: 1rem 0;
+  max-width: 2000px;
+  margin: 0 auto;
+  width: 100%;
+  position: sticky;
+  top: 0; 
+  z-index: 1000;
+}
+.visible{
+  display: block;
+}
+.hidden{
+  display: none;
+}
+.brand {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+
+.headerLogo {
+  height: 40px;
+  transition: height 0.3s ease;
+}
+
+.searchContainer {
+  position: relative;
+  width: 100%;
+  max-width: 500px;
+  margin: 0.5rem 0;
+}
+
+.searchGroup {
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+/* Theme-specific styles */
+.searchInput,
+.searchInpLight {
+  border-radius: 20px 0 0 20px;
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  width: 100%;
+}
+
+.searchInput {
+  background-color: #2a2a2a;
+  border: 1px solid #ffd700;
+  color: #ffd700;
+}
+
+.searchInpLight {
+  background-color: #ffffff;
+  border: 1px solid #2a2a2a;
+  color: #2a2a2a;
+}
+
+.searchInput:focus,
+.searchInpLight:focus {
+  outline: none;
+  box-shadow: 0 0 6px rgba(0, 0, 0, 0.2);
+}
+
+.searchButton,
+.inp {
+  border-radius: 0 20px 20px 0;
+  padding: 0.75rem 1rem;
+  transition: all 0.3s ease;
+}
+
+.searchButton {
+  background-color: #2a2a2a;
+  border: 1px solid #ffd700;
+  border-left: none;
+  color: #ffd700;
+}
+
+.inp {
+  background-color: #ffffff;
+  border: 1px solid #2a2a2a;
+  color: #2a2a2a;
+}
+
+.searchResults,
+.searchResultsLight {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  border-radius: 8px;
+  margin-top: 0.5rem;
+  max-height: 300px;
+  overflow-y: auto;
+  z-index: 1000;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.searchResults {
+  background-color: #2a2a2a;
+  border: 1px solid #ffd700;
+}
+
+.searchResultsLight {
+  background-color: #ffffff;
+  border: 1px solid #2a2a2a;
+}
+
+.searchResultItem,
+.searchResultItemLight {
+  display: flex;
+  align-items: center;
+  padding: 0.75rem 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.searchResultItem { color: #ffd700; }
+.searchResultItemLight { color: #2a2a2a; }
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.navLink {
+  color: #ffd700;
+  padding: 0.5rem 1rem;
+  transition: color 0.3s ease;
+}
+
+.categoryDropdown {
+  position: relative;
+}
+
+.categoryText,
+.categoryTextLight {
+  cursor: pointer;
+  padding: 0.5rem 1rem;
+  transition: all 0.3s ease;
+}
+
+.categoryText { color: #ffd700; }
+.categoryTextLight { color: #3a3a3a; }
+
+.dropdownMenu,
+.dropdownMenuLight {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 220px;
+  border-radius: 4px;
+  padding: 0.5rem 0;
+  z-index: 1000;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.dropdownMenu {
+  background-color: #2a2a2a;
+  border: 1px solid #ffd700;
+}
+
+.dropdownMenuLight {
+  background-color: white;
+  border: 1px solid #3a3a3a;
+}
+
+.parentItem,
+.parentItemLight,
+.childItem,
+.childItemLight {
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.parentItem,
+.childItem { color: #ffd700; }
+.parentItemLight,
+.childItemLight { color: #3a3a3a; }
+
+.parentContent,
+.parentContentLight {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem 1rem;
+}
+
+.childMenu{
+  background-color: #2a2a2a;
+}
+.childMenuLight{
+  background-color: #ffffff;
+}
+.bgDark{
+  background-color: #2a2a2a;
+
+}
+.bgLight{
+  background-color: #ffffff;
+
+}
+
+.childMenu,
+.childMenuLight {
+  position: absolute;
+  top: 0;
+  left: 100%;
+  min-width: 220px;
+  border-radius: 4px;
+  padding: 0.5rem 0;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.childItem,
+.childItemLight {
+  padding: 0.5rem 1rem;
+}
+
+.themeButton {
+  color: #ffd700;
+  padding: 0.5rem;
+  transition: all 0.3s ease;
+}
+
+.authButton {
+  background-color: #ffd700;
+  color: #000000;
+  border: none;
+  padding: 0.5rem 1.5rem;
+  border-radius: 20px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+/* Responsive Design */
+@media (max-width: 991px) {
+  .navbar {
+    padding: 0.5rem 0;
+  }
+
+  .headerLogo {
+    height: 30px;
+  }
+
+  .searchContainer {
+    max-width: 100%;
+    margin: 1rem 0;
+  }
+
+  .nav {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+
+  .dropdownMenu,
+  .dropdownMenuLight {
+    position: static;
+    box-shadow: none;
+    border: none;
+    width: 100%;
+  }
+
+  .childMenu,
+  .childMenuLight {
+    position: static;
+    box-shadow: none;
+    border: none;
+    width: 100%;
+    padding-left: 1rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .authButton {
+    width: 100%;
+    margin: 0.5rem 0;
+  }
+
+  .themeButton {
+    margin: 0.5rem 0;
+  }
+}

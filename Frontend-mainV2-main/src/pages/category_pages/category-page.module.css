@@ -1,0 +1,352 @@
+.categoryPage {
+    background-color: #1a1a1a;
+    min-height: 100vh;
+    padding: 2rem 0;
+  }
+  [data-bs-theme="light"] .categoryPage {
+    background-color: #ffffff;
+  }
+  
+  .content {
+    max-width: 1800px;
+    margin: 0 auto;
+  }
+  
+  .title {
+    color: #ffd700;
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    font-weight: bold;
+  }
+  [data-bs-theme="light"] .title{
+    color: #000000;
+  }
+  
+  .subtitle {
+    color: #cccccc;
+    text-align: center;
+    font-size: 1.2rem;
+    margin-bottom: 3rem;
+  }
+  [data-bs-theme="light"] .lessonsList h3{
+    color: #6d6b6b;
+  }
+  .error {
+    color: #ff6b6b;
+    text-align: center;
+    font-size: 1.2rem;
+    margin: 2rem 0;
+  }
+  
+  .courseGrid {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+  }
+  
+  .loadingContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 200px;
+    color: #ffd700;
+  }
+  [data-bs-theme="light"] .loadingContainer {
+    color: #181818;
+  }
+  
+  
+  .spinner {
+    color: #ffd700;
+  }
+  [data-bs-theme="light"] .spinner{
+    color: #181818;
+  }
+  
+  .courseCard {
+    background-color: #2a2a2a;
+    border-radius: 10px;
+    height: 100%;
+    transition: transform 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+  [data-bs-theme="light"] .courseCard{
+    background-color: #ffffff;
+  }
+  
+  .courseCard:hover {
+    transform: translateY(-5px);
+  }
+  
+  .courseHeader {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  .courseLogo {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 8px;
+  }
+  
+  .courseName {
+    color: #ffd700;
+    font-size: 1.5rem;
+    margin: 0;
+  }
+  [data-bs-theme="light"] .courseName{
+    color: #131313;
+  }
+  
+  .courseInfo {
+    color: #ffd700;
+    margin-bottom: 1.5rem;
+  }
+  [data-bs-theme="light"] .courseInfo{
+    color: #131313;
+  }
+  
+  .courseInfo p {
+    margin: 0.5rem 0;
+    font-size: 1rem;
+  }
+  
+  .courseLessons {
+    margin-bottom: 1.5rem;
+  }
+  
+  .lessonProgress {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+  }
+  
+  .lessonName {
+    color: #ffd700;
+    width: 80px;
+  }
+  
+  [data-bs-theme="light"] .lessonName {
+    color: #050505;
+  }
+  .progressBar {
+    flex-grow: 1;
+    height: 8px;
+    background-color: #3a3a3a;
+    border-radius: 4px;
+    overflow: hidden;
+  }
+  
+  .progressFill {
+    height: 100%;
+    background-color: #ffd700;
+    transition: width 0.3s ease;
+  }
+  
+  .progressText {
+    color: #ffd700;
+    width: 50px;
+    text-align: right;
+  }
+  
+  .detailsButton {
+    width: 100%;
+    padding: 0.75rem;
+    background-color: #ffd700;
+    border: none;
+    border-radius: 5px;
+    color: #000000;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  [data-bs-theme="light"] .detailsButton{
+    color: #ffffff;
+    background-color: #000000;
+  }
+  
+  .detailsButton:hover {
+    background-color: #ffea00;
+  }
+  
+  .noCourses {
+    color: #ffd700;
+    text-align: center;
+    font-size: 1.2rem;
+  }
+  
+  @media (max-width: 768px) {
+    .courseGrid {
+      gap: 1rem;
+    }
+  
+    .title {
+      font-size: 2rem;
+    }
+  
+    .subtitle {
+      font-size: 1rem;
+    }
+  
+    .courseCard {
+      padding: 1rem;
+    }
+  
+    .courseName {
+      font-size: 1.2rem;
+    }
+  }
+  
+  
+  /* .coursesPage {
+  min-height: 100vh;
+  color: #ffd700;
+} */
+
+.pageTitle {
+  font-size: 2.5rem;
+  text-align: center;
+  margin-bottom: 2rem;
+  color: #ffd700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+.pageTitleLight{
+  font-size: 2.5rem;
+  text-align: center;
+  margin-bottom: 2rem;
+  color: black;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+.courseCard {
+  background-color: #2a2a2a;
+  border-radius: 5px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  height: 450px;
+  display: flex;
+  flex-direction: column;
+}
+.courseCardLight{
+    border-radius: 5px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    height: 450px;
+    border: 1px solid gray;
+    color: black ;
+    display: flex;
+    flex-direction: column;
+}
+.courseCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(255, 215, 0, 0.2);
+}
+.courseCardLight:hover{
+  transform: translateY(-8px);
+  box-shadow: 0 10px 20px rgba(53, 53, 53, 0.2);
+}
+.courseImage {
+  width: 100%;
+  height: 170px;   
+  object-fit: cover;   
+  border-bottom: 2px solid #ffd700;  
+  transition: transform 0.2s ease;  
+}
+
+.courseContent {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.courseTitle {
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+  color: #ffd700;
+}
+.courseTitleLight{
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+  color:black;
+}
+
+.courseDescription {
+  font-size: 0.9rem;
+  color: #cccccc;
+  margin-bottom: 0.3rem;
+  flex-grow: 1;
+}
+.courseDescriptionLight{
+  font-size: 0.9rem;
+  color: #909090;
+  margin-bottom: 0.3rem;
+  flex-grow: 1;
+}
+
+.courseInfo {
+  margin-bottom: 1rem;
+}
+
+.courseInstructor,
+.coursePrice {
+  display: flex;
+  align-items: center;
+  font-size: 0.9rem;
+  color: #ffd700;
+  margin-bottom: 0.5rem;
+}
+.courseInstructorLight,
+.coursePriceLight{
+  display: flex;
+  align-items: center;
+  font-size: 0.9rem;
+  color: #636363;
+  margin-bottom: 0.5rem;
+}
+.icon {
+  margin-right: 0.5rem;
+}
+
+.detailsButton {
+  background-color: #ffd700;
+  color: #000000;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.detailsButton:hover {
+  background-color: #ffea00;
+}
+
+.spinner {
+  color: #ffd700;
+}
+ 
+.loadingText,
+.errorText,
+.noCourses {
+  color: #ffd700;
+  text-align: center;
+  font-size: 1.2rem;
+  margin-top: 2rem;
+}
+
+.errorText {
+  color: #ff6b6b;
+} 
+

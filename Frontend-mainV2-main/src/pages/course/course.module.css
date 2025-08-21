@@ -1,0 +1,100 @@
+:root {
+  --bg-color: #ffffff;
+  --text-color: #000000;
+  --accent-color: #ffd700;
+  --input-bg: #ffffff;
+  --input-border: #ced4da;
+  --button-bg: #ffd700;
+  --button-color: #000000;
+  --tab-active-bg: #ffd700;
+  --tab-active-color: #000000;
+}
+
+[data-theme="dark"] {
+  --bg-color: #212529;
+  --text-color: #ffd700;
+  --accent-color: #ffd700;
+  --input-bg: #333333;
+  --input-border: #555555;
+  --button-bg: #ffd700;
+  --button-color: #000000;
+  --tab-active-bg: #ffd700;
+  --tab-active-color: #000000;
+}
+
+.addCoursePage {
+  min-height: 100vh;
+  padding: 2rem 0;
+  transition: all 0.3s ease;
+  background-color: var(--bg-color);
+}
+
+.pageTitle {
+  color: var(--accent-color);
+  text-align: center;
+  margin-bottom: 2rem;
+  font-size: 2.5rem;
+}
+
+.customTabs {
+  border-bottom: 2px solid var(--accent-color);
+}
+
+.customTab {
+  color: var(--text-color) !important;
+  background-color: transparent !important;
+  border: none !important;
+  margin-right: 1rem;
+  padding: 0.5rem 1rem;
+  transition: all 0.3s ease;
+}
+
+.customTab:hover,
+.customTab.active {
+  color: var(--tab-active-color) !important;
+  background-color: var(--tab-active-bg) !important;
+  border-radius: 4px 4px 0 0;
+}
+
+.formControl {
+  background-color: var(--input-bg) !important;
+  color: var(--text-color) !important;
+  border-color: var(--input-border) !important;
+}
+
+.formControl:focus {
+  border-color: var(--accent-color) !important;
+  box-shadow: 0 0 0 0.2rem rgba(255, 215, 0, 0.25) !important;
+}
+
+.submitButton {
+  background-color: var(--button-bg) !important;
+  color: var(--button-color) !important;
+  border: none !important;
+  padding: 0.5rem 1.5rem;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.submitButton:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+:global(.nav-tabs) {
+  border-bottom: none !important;
+}
+
+:global(.tab-content) {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  padding: 2rem;
+  border-radius: 0 0 8px 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+:global(.tab-content:hover) {
+  box-shadow: 0 0 15px var(--accent-color);
+}
+

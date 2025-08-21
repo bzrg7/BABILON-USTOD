@@ -1,0 +1,10 @@
+:root,
+[data-bs-theme="light"] {
+  --bs-body-color: #333;
+  --bs-border-color: #ccc;
+}
+
+[data-bs-theme="dark"] {
+  --bs-body-color: #ffd700;
+  --bs-border-color: #ffd700;
+}
